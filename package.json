@@ -1,0 +1,16 @@
+{
+  "name": "radio-vocale",
+  "version": "6.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "dependencies": {
+    "@discordjs/voice": "^0.18.0",
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "@distube/ytdl-core": "^4.16.0",
+    "discord.js": "^14.16.3",
+    "libsodium-wrappers": "^0.7.15",
+    "opusscript": "^0.0.8",
+    "youtube-sr": "^4.3.11"
+  }
+}
